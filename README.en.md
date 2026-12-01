@@ -1,6 +1,6 @@
 # A SAT package for Go
 
-*The Korean original of this file is [README.md](README.md).*
+[한국어](README.md) | English
 
 A Go port of
 [**SAT13**](https://www-cs-faculty.stanford.edu/~knuth/programs/sat13.w)
