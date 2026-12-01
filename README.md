@@ -1,5 +1,7 @@
 # Go를 위한 SAT 패키지
 
+*이 글의 영어판은 [README.en.md](README.en.md)에 있다.*
+
 커누스가 『The Art of Computer Programming』 7.2.2.2절을 준비하며 쓴 SAT
 솔버들 가운데 가장 빠른
 [**SAT13**](https://www-cs-faculty.stanford.edu/~knuth/programs/sat13.w)
