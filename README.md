@@ -1,7 +1,5 @@
 # A SAT package for Go
 
-*The Korean version of this file is [README.ko.md](README.ko.md).*
-
 A Go port of
 [**SAT13**](https://www-cs-faculty.stanford.edu/~knuth/programs/sat13.w)
 (Algorithm 7.2.2.2C, CDCL), the fastest of the SAT solvers Knuth wrote while
